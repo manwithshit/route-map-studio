@@ -73,7 +73,7 @@
 
 ## 一键安装
 
-在 Mac 的「终端」里粘贴这一行回车：
+在 Mac 的「终端」里粘贴这一行回车（Windows 在 Git Bash 或 WSL 里跑同一行）：
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/manwithshit/route-map-studio/main/install.sh | bash
@@ -81,7 +81,7 @@ curl -fsSL https://raw.githubusercontent.com/manwithshit/route-map-studio/main/i
 
 脚本会把仓库下载到 `~/route-map-studio`，使用冻结锁文件安装依赖并自动打开本地工作台 `http://127.0.0.1:5317`（首次约 1–3 分钟）。
 
-- **环境要求**：Apple 芯片（M 系列）Mac、[Node.js](https://nodejs.org) **22.12+（LTS）/ 24.x / 26+**、`git`（运行 `xcode-select --install` 即可安装）。缺哪项脚本会直接给出提示。
+- **环境要求**：Apple 芯片（M 系列）Mac 或 Windows（用 Git Bash 或 WSL 跑安装脚本）、[Node.js](https://nodejs.org) **22.12+（LTS）/ 24.x / 26+**、`git`（Mac 上运行 `xcode-select --install` 即可安装）。缺哪项脚本会直接给出提示。
 - **零全局污染**：未全局安装 `pnpm` 时，脚本会通过 `npx --yes pnpm@10` 临时调用，不改动你的全局环境。
 - **后续启动**：
   - 已全局安装 `pnpm`：`cd ~/route-map-studio && pnpm start`
@@ -134,7 +134,7 @@ pnpm start
 
 ### 当前边界
 
-- 仅在 **Apple 芯片（M 系列）Mac** 验证过，Intel Mac 与 Windows 暂不支持。
+- 已在 **Apple 芯片（M 系列）Mac 与 Windows** 上验证过，Intel Mac 暂未验证。
 - 画面限定**同一座城市尺度**（上限 80 公里），不展示国界/省界、行政区文字与地球视角；按开源地图许可要求，画面底部始终保留地图数据署名。
 - 算路固定采用骑行路网，避免驾车路网受单行道影响产生无意义绕行；算路与底图依赖公益服务，请合理控制个人使用频率。
 
